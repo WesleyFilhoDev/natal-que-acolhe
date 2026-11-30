@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natal que Acolhe — doação via Pix</title>
+  <meta name="description" content="Doe pelo Pix e ajude o Natal que Acolhe 2026 a acontecer.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="pagina">
+
+    <header class="topo topo-doacao">
+      <a class="voltar" href="index.html">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+        Voltar
+      </a>
+      <img src="img/logo.svg" width="34" height="35" alt="Natal que Acolhe">
+    </header>
+
+    <main>
+      <div class="doacao-foto">
+        <img src="img/natal-2025-presentes.jpg" alt="Crianças com os presentes do Natal que Acolhe 2025">
+      </div>
+
+      <section class="doacao-intro">
+        <p class="sobretitulo">Doação via Pix</p>
+        <h1>Ajude o Natal 2026 a acontecer</h1>
+        <p class="texto">Sua doação ajuda a comprar presentes, lanches e materiais para as brincadeiras. Qualquer valor faz diferença.</p>
+      </section>
+
+      <section class="pix">
+        <div class="pix-caixa">
+          <img src="img/qrcode-pix.png" alt="QR Code Pix para doar a Anna Julia Aguiar Vidal, chave (88) 99236-8946">
+          <div class="pix-chave">
+            <span>Chave Pix · celular</span>
+            <div id="chave-pix" data-chave="88992368946">(88) 99236-8946</div>
+          </div>
+          <button type="button" class="botao botao-vermelho" id="copiar">
+            <svg id="icone-copiar" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path></svg>
+            <svg id="icone-copiado" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden><path d="M20 6 9 17l-5-5"></path></svg>
+            <span id="texto-copiar" aria-live="polite">Copiar chave Pix</span>
+          </button>
+          <p class="pix-erro" id="erro-copiar" role="status" hidden>Não deu para copiar. Toque e segure a chave acima para copiar.</p>
+          <p class="pix-recebedor">Recebedor: <strong>Anna Julia Aguiar Vidal</strong></p>
+        </div>
+      </section>
+
+      <section class="passos">
+        <h2 class="titulo-secao">Como doar</h2>
+        <ol>
+          <li><span>1</span><p>Abra o app do seu banco e entre na área Pix.</p></li>
+          <li><span>2</span><p>Escaneie o QR Code ou escolha “Pagar com chave” e cole a chave copiada.</p></li>
+          <li><span>3</span><p>Confira o nome do recebedor, digite o valor e confirme.</p></li>
+        </ol>
+      </section>
+
+      <section class="obrigado">
+        <div class="obrigado-caixa">
+          <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.6 6.1 6.6.5-5 4.3 1.6 6.4L12 16.3l-5.8 3.5 1.6-6.4-5-4.3 6.6-.5Z" fill="#E2A43B" stroke="#E2A43B" stroke-width="1.2" stroke-linejoin="round"></path></svg>
+          <h2>Obrigado por acolher com a gente</h2>
+          <p>Quer ajudar de outro jeito? Fale com a gente no Instagram.</p>
+          <a href="https://www.instagram.com/natalqueacolhe/">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><path d="M17.5 6.5h.01"></path></svg>
+            @natalqueacolhe
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape rodape-doacao">
+      <small>© 2026 Natal que Acolhe</small>
+    </footer>
+
+  </div>
+  <script src="js/doacao.js"></script>
+</body>
+</html>

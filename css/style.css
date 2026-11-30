@@ -1,0 +1,209 @@
+:root {
+  --vermelho: #B0302A;
+  --vermelho-escuro: #8E231F;
+  --verde: #2D6A47;
+  --verde-noite: #1E4A32;
+  --dourado: #E2A43B;
+  --creme: #F8F3EA;
+  --tinta: #2B211C;
+  --texto: #4A3C33;
+  --texto-suave: #6B5A4E;
+  --borda: #EADFCC;
+  --titulo: 'Bricolage Grotesque', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--creme);
+  color: var(--tinta);
+  font-family: Figtree, system-ui, sans-serif;
+}
+
+a { color: var(--verde); }
+a:hover { color: var(--verde-noite); }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--dourado); outline-offset: 3px; }
+
+img { display: block; max-width: 100%; }
+h1, h2, h3, p { margin: 0; }
+
+.pagina {
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Cabeçalho */
+.topo {
+  height: 72px;
+  padding: 0 10px 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.topo-doacao { height: 64px; padding: 0 20px 0 8px; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.marca-texto { display: flex; flex-direction: column; font-family: var(--titulo); line-height: 0.95; }
+.marca-texto strong { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--vermelho); }
+.marca-texto span { font-size: 13px; font-weight: 600; color: var(--verde); margin-top: 2px; }
+
+.botao-icone {
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  border-radius: 12px; color: var(--tinta);
+}
+.voltar {
+  min-height: 44px; padding: 0 12px;
+  display: flex; align-items: center; gap: 6px;
+  border-radius: 12px; color: var(--tinta);
+  text-decoration: none; font-size: 16px; font-weight: 600;
+}
+
+/* Textos comuns */
+.sobretitulo { font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--verde); }
+.titulo-secao { font-family: var(--titulo); font-size: 28px; line-height: 1.1; font-weight: 800; letter-spacing: -0.015em; }
+
+/* Botões */
+.botao {
+  height: 56px; border: 0; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center; gap: 10px;
+  font-family: inherit; font-size: 17px; font-weight: 700;
+  text-decoration: none; cursor: pointer; width: 100%;
+}
+.botao-vermelho { background: var(--vermelho); color: #FFFFFF; }
+.botao-vermelho:hover { background: var(--vermelho-escuro); color: #FFFFFF; }
+.botao-creme { background: var(--creme); color: var(--vermelho-escuro); margin-top: 6px; }
+.botao-creme:hover { color: var(--vermelho); }
+.botao-contorno {
+  height: 52px; border: 1.5px solid #D9CBB3; color: var(--tinta);
+  font-size: 16px; font-weight: 600; gap: 8px;
+}
+.botao-contorno:hover { color: var(--tinta); background: #F1E8D9; }
+
+/* Hero */
+.hero { padding: 0 16px; }
+.hero-foto { position: relative; height: 268px; border-radius: 22px; overflow: hidden; background: #E9DDC8; }
+.hero-foto img { width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+.selo {
+  position: absolute; left: 12px; bottom: 12px;
+  padding: 6px 12px; border-radius: 999px;
+  background: var(--creme); color: var(--tinta);
+  font-size: 13px; font-weight: 600;
+}
+
+.intro { padding: 28px 20px 40px; display: flex; flex-direction: column; gap: 16px; }
+.intro h1 { font-family: var(--titulo); font-size: 40px; line-height: 1.04; font-weight: 800; letter-spacing: -0.025em; }
+.intro h1 span { color: var(--vermelho); }
+.intro p.texto { font-size: 17px; line-height: 26px; color: var(--texto); }
+.acoes { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+
+/* O que a gente leva */
+.leva { padding: 8px 20px 48px; display: flex; flex-direction: column; gap: 20px; }
+.cards { display: flex; flex-direction: column; gap: 12px; }
+.card {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 18px; border-radius: 18px;
+  background: #FFFFFF; border: 1px solid var(--borda);
+}
+.card-icone {
+  width: 48px; height: 48px; flex-shrink: 0; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center; color: #FFFFFF;
+}
+.icone-vermelho { background: var(--vermelho); }
+.icone-verde { background: var(--verde); }
+.icone-dourado { background: var(--dourado); color: var(--tinta); }
+.card div { display: flex; flex-direction: column; gap: 4px; }
+.card h3 { font-family: var(--titulo); font-size: 19px; line-height: 1.2; font-weight: 700; }
+.card p { font-size: 15px; line-height: 22px; color: var(--texto-suave); }
+
+/* Último Natal */
+.ultimo { background: var(--verde-noite); color: var(--creme); padding: 48px 20px; display: flex; flex-direction: column; gap: 24px; }
+.ultimo-cabecalho { display: flex; flex-direction: column; gap: 8px; }
+.ultimo .sobretitulo { color: var(--dourado); }
+.ultimo h2 { font-size: 30px; color: var(--creme); }
+.ultimo-cabecalho p { font-size: 16px; line-height: 24px; color: #DCE6DE; }
+.ultimo figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.ultimo figure img { width: 100%; object-fit: cover; border-radius: 18px; }
+.ultimo figcaption { font-size: 14px; line-height: 20px; color: #C9D8CD; }
+.foto-larga img { height: 262px; object-position: center 70%; }
+.grade-fotos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.grade-fotos img { height: 300px; }
+.grade-fotos figure:first-child img { object-position: center 40%; }
+.grade-fotos figure:last-child img { object-position: center 30%; }
+
+/* Chamada para doar */
+.chamada { padding: 40px 16px 24px; }
+.chamada-caixa {
+  padding: 28px 22px; border-radius: 24px;
+  background: var(--vermelho); color: #FFFFFF;
+  display: flex; flex-direction: column; gap: 14px;
+}
+.chamada-caixa h2 { color: #FFFFFF; }
+.chamada-caixa p { font-size: 16px; line-height: 24px; color: #FBE9E6; }
+
+/* Rodapé */
+.rodape {
+  margin-top: auto; padding: 28px 20px 40px;
+  display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center;
+}
+.rodape-nome { font-family: var(--titulo); font-size: 18px; font-weight: 800; color: var(--vermelho); }
+.rodape a { min-height: 44px; display: flex; align-items: center; font-size: 15px; font-weight: 600; }
+.rodape small { font-size: 13px; color: var(--texto-suave); }
+
+/* Página de doação */
+.doacao-foto { padding: 0 16px; }
+.doacao-foto img { width: 100%; height: 180px; object-fit: cover; object-position: center 42%; border-radius: 22px; }
+.doacao-intro { padding: 24px 20px 8px; display: flex; flex-direction: column; gap: 12px; }
+.doacao-intro .sobretitulo { color: var(--vermelho); }
+.doacao-intro h1 { font-family: var(--titulo); font-size: 34px; line-height: 1.06; font-weight: 800; letter-spacing: -0.025em; }
+.doacao-intro p.texto { font-size: 17px; line-height: 26px; color: var(--texto); }
+
+.pix { padding: 16px 16px 0; }
+.pix-caixa {
+  padding: 24px; border-radius: 24px;
+  background: #FFFFFF; border: 1px solid var(--borda);
+  display: flex; flex-direction: column; align-items: center; gap: 20px;
+}
+.pix-caixa > img { width: 240px; height: 240px; }
+.pix-chave { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+.pix-chave span { font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--texto-suave); }
+.pix-chave div {
+  padding: 14px 16px; border-radius: 14px; background: var(--creme);
+  font-size: 17px; line-height: 24px; font-weight: 600;
+  word-break: break-all; user-select: all;
+}
+.pix-erro { margin-top: -8px; font-size: 14px; line-height: 20px; color: var(--vermelho-escuro); text-align: center; }
+.pix-recebedor { font-size: 14px; line-height: 20px; color: var(--texto-suave); text-align: center; }
+.pix-recebedor strong { color: var(--tinta); }
+[hidden] { display: none !important; }
+
+.passos { padding: 36px 20px 8px; display: flex; flex-direction: column; gap: 16px; }
+.passos h2 { font-size: 24px; line-height: 1.15; }
+.passos ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.passos li { display: flex; gap: 14px; align-items: flex-start; }
+.passos li span {
+  width: 32px; height: 32px; flex-shrink: 0; border-radius: 999px;
+  background: var(--verde); color: #FFFFFF;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 15px; font-weight: 700;
+}
+.passos li p { padding-top: 5px; font-size: 16px; line-height: 22px; }
+
+.obrigado { padding: 28px 16px 0; }
+.obrigado-caixa {
+  padding: 24px 22px; border-radius: 24px;
+  background: var(--verde-noite); color: var(--creme);
+  display: flex; flex-direction: column; gap: 10px;
+}
+.obrigado-caixa h2 { font-family: var(--titulo); font-size: 22px; line-height: 1.2; font-weight: 800; }
+.obrigado-caixa p { font-size: 16px; line-height: 24px; color: #DCE6DE; }
+.obrigado-caixa a {
+  align-self: flex-start; min-height: 44px;
+  display: flex; align-items: center; gap: 8px;
+  color: var(--dourado); text-decoration: none; font-size: 16px; font-weight: 700;
+}
+.obrigado-caixa a:hover { color: #F0BE62; }
+.rodape-doacao { padding-bottom: 36px; }
